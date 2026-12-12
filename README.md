@@ -34,16 +34,17 @@ IT support technician in a managed services environment, supporting Windows and 
 
 ## Certifications
 
-| Certification | Earned |
-| --- | --- |
-| CompTIA Network+ | Jun 2025 |
-| CompTIA A+ | Apr 2025 |
-| CompTIA Project+ | Mar 2026 |
-| AWS Certified Cloud Practitioner | Sep 2025 |
-| Microsoft Azure Fundamentals (AZ-900) | Jun 2025 |
-| Microsoft 365 Fundamentals (MS-900) | Dec 2025 |
-| ITIL 4 Foundation | May 2025 |
-| TestOut PC Pro | Dec 2021 |
+| Certification | Earned | Verification |
+| --- | --- | --- |
+| CompTIA Security+ | Aug 2026 | [View credential](https://www.credly.com/badges/39e5858a-e1df-45b9-814d-39bed4cec45b/public_url) |
+| CompTIA Network+ | Jun 2025 | [View credential](https://www.credly.com/badges/2bc0379e-3125-426b-93cf-c01e303b8ad4/public_url) |
+| CompTIA A+ | Apr 2025 | [View credential](https://www.credly.com/badges/7e6688ec-8721-4abe-9e2b-7b88b2db367d) |
+| CompTIA Project+ | Mar 2026 | [View credential](https://www.credly.com/badges/de97f8fe-60c3-4ff7-9f4a-cd8d82c0aa6d/linked_in_profile) |
+| AWS Certified Cloud Practitioner | Sep 2025 | [View credential](https://www.credly.com/badges/6f54752b-899e-417c-aded-5e99040e35e1/public_url) |
+| Microsoft Azure Fundamentals (AZ-900) | Jun 2025 | [View credential](https://learn.microsoft.com/en-us/users/0x1zak/credentials/222d66ebd724922e) |
+| Microsoft 365 Fundamentals (MS-900) | Dec 2025 | [View credential](https://learn.microsoft.com/en-us/users/0x1zak/credentials/515b1add3fe43aac) |
+| ITIL 4 Foundation | May 2025 | [View credential](https://drive.google.com/file/d/1LqIQu5CAI2WaeRd1oaMurxVdMkKTmME-/view) |
+| TestOut PC Pro | Dec 2021 | [Verify credential](https://certification.platform.comptia.org/verifycert/6-1C6-HR687) |
 
 ## Education
 

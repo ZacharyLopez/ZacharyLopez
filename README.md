@@ -28,6 +28,14 @@ Currently completing a **Bachelor of Science in Information Technology at Wester
 
 ---
 
+## Professional Portfolio
+
+### [Enterprise IT Operations](https://github.com/ZacharyLopez/enterprise-it-operations)
+
+Representative MSP support case studies covering Microsoft 365 user lifecycle management, network infrastructure mapping, VPN troubleshooting, Windows endpoints, cloud file synchronization and business telephony. Workflows are illustrative and exclude confidential client information. Repository access may be restricted pending review.
+
+---
+
 ## Featured Projects
 
 ### [Active Directory Enterprise Lab](https://github.com/ZacharyLopez/active-directory-enterprise-lab)

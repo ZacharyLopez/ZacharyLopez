@@ -32,6 +32,8 @@ Currently completing a **Bachelor of Science in Information Technology at Wester
 
 ### [Enterprise IT Operations](https://github.com/ZacharyLopez/enterprise-it-operations)
 
+Featured professional project: [New Office IT Infrastructure & Workstation Deployment](https://github.com/ZacharyLopez/enterprise-it-operations/blob/main/case-studies/new-office-deployment.md) — onsite workstation setup, peripherals, cable management, Office activation, Outlook and MFA.
+
 Representative MSP support case studies covering Microsoft 365 user lifecycle management, network infrastructure mapping, VPN troubleshooting, Windows endpoints, cloud file synchronization and business telephony. Workflows are illustrative and exclude confidential client information. Repository access may be restricted pending review.
 
 ---
